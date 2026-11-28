@@ -28,5 +28,6 @@ Python and Tableau Claim Check
   The expected result is that the Python and Tableau values have a difference of 0 for each neighborhood when the same data, filters, and aggregation are used.
   The comparison and supporting worksheet evidence are included in the Tableau workbook.
 Tableau Evidence
-Tableau workbook: KS Tableau Mod2.twb
-The workbook contains the selected November 2026 chart and the Python and Tableau comparison worksheet. 
+    Tableau workbook: KS Tableau Mod2.twb
+    The workbook contains the selected November 2026 chart and the Python and Tableau comparison worksheet. 
+This repository documents the November 2026 Tableau visualization and Python claim-check process for comparing workshop attendance across neighborhoods. 
